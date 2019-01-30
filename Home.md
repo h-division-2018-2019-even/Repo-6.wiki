@@ -2,7 +2,7 @@
 Agriculture is the backbone of Indian economy.Planting is the most important process in agriculture. It is a very exhausting and slow process that requires a lot of human effort. Here we propose the design and manufacture of a fully automatic seed sowing bot that automates this task.Also the unskilled farmer can be easily operated automatic seed sowing system.In this project we are focused on seed sowing processes and a attempt to solve the problem.
 
 # Existing solutions to the given problem
-Some of the existting solutions to the given problem are mentiones below
+Some of the existing solutions to the given problem are mentiones below
 
 ### 1.
 The robot consists of a funnel as the arrangement to pour seeds into a lower container. There we use a gear shaft such as bucket teeth to collect limited quantities of seeds and pour them into the soil in a stable manner in the right amount. The front of the robot consists of a folded plate that drags on the floor to make a groove in front of the machine before the seeds are poured into it. The back of the robot consists of a curved rod similar to the tail that is used again to pour the soil over the seeds planted covering them with earth. Thus, the system fully automated the seed seeding process using a mechanically robotic intelligent design system.
