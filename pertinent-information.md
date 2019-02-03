@@ -25,7 +25,7 @@ https://r.search.yahoo.com/_ylt=AwrPhOrlnVFcZCUA7BO7HAx.;_ylu=X3oDMTBzc200aHJzBG
 
 
 
-### 2.
+### 2. Automated seed sowing bot
 [1]![](http://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot-project2.jpg)
                                     fig.1
 
@@ -41,12 +41,12 @@ https://in.video.search.yahoo.com/video/play;_ylt=AwrPhtt5n1FcixUAc5PmHAx.;_ylu=
                                        
 
 fig.2
-### 3.automatic seeds seeder/vegetable seeds planting machine/agriculture seeder machine
+### 4.automatic seeds seeder/vegetable seeds planting machine/agriculture seeder machine
  The machine is equipped with 7.5 horsepower gasoline engine as the driving force to ensure strong power.variable speed adjustment, multi gear optional, easy to use.the front and rear double power, stronger power, not easy to slip.
 random adjustment of plant distance, row distance and depth.the clock is accurate, can achieve one hole, one grain, accuracy 99%.It is suitable for precise seeding of all small grains of vegetables, flowers, grains and Chinese medicin
 ![](http://sc01.alicdn.com/kf/HTB1WKLYHFXXXXXcXXXXq6xXFXXXq/automatic-seeds-seeder-vegetable-seeds-planting-machine.jpg)
 
-### 4.Solar Powered Seed Sowing and Pesticide Spraying Farmingbot with Wireless Control 
+### 5.Solar Powered Seed Sowing and Pesticide Spraying Farmingbot with Wireless Control 
 The farmingbot will be started through the initialization of Bluetooth HC-05 module and configuration of android application developed. After
 that robot can start moving forward and performs various operations like digging, seed sowing, closing the pit, pesticide
 spraying. The digging operation is performed by the sharp pointed iron plough is attached on the front of farmingbot and
