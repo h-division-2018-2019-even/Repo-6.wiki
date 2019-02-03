@@ -156,7 +156,7 @@ sl.no| Components|Application|Links
 -|-|-|-
 5|servomotor| for precise control of angular or linear position, velocity and acceleration.|https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwie7Mq8iqDgAhUYHisKHYrQAmYYABAYGgJzZg&ohost=www.google.com&cid=CAESEeD2vWmq2LeoHNGBiROBF49L&sig=AOD64_0VOaI7YHHvVEbelTkJSwKW3JF5_A&ctype=5&q=&ved=0ahUKEwiNh8W8iqDgAhVLKo8KHbd0A1oQ9aACCK8C&adurl=
 -|-|-|-
-6|https://www.amazon.in/Easy-Electronics-ARDUINO-MEGA-Cable/dp/B07F44YK11/ref=sr_1_2?ie=UTF8&qid=1549214914&sr=8-2&keywords=arduino+mega+2560|
+6|Arduino|The In-Circuit Serial Programming header makes it easy to program this device while being installed in a complete system. |https://www.amazon.in/Easy-Electronics-ARDUINO-MEGA-Cable/dp/B07F44YK11/ref=sr_1_2?ie=UTF8&qid=1549214914&sr=8-2&keywords=arduino+mega+2560
 
 
 ***
