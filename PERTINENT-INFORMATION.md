@@ -14,6 +14,15 @@ a system  We can control the speed of the DC motor which is an electrical compon
 The Farm Bot Genesis(Name of seed sowing bot) is able to plant over 30 different crops including potatoes, peas, squash, artichokes and chard in an area of 2.9 meters × 1.4 meters with a maximum plant height of 0.5 meters. It can cultivate a variety of crops within same area at the same time and is able to operate indoors, outdoors and covered areas. The Farm bot Genesis can perform almost all processes prior to harvesting including sowing, mechanical weed control. It requires electricity, an internet connection. The Farm Bot Genesis is able to gather data to take into account factors such as age of the plant and local weather conditions from both local sensors and external data from the internet.
 https://en.wikipedia.org/wiki/FarmBot
 
+##www.youtube.com
+### 1.https://www.youtube.com/watch?v=rI8dLB3Z3bc
+   Description:utomatic Seed sowing robot is project which is useful for farmers in present world.By using seed sowing 
+   robot  we can  sowing automatically soybean, maize, pigeon pea, Bengal gram, groundnut etc
+   the method of seed sowing is  scattering,and the bot is controlled by micro controller,and the seed is stored in 
+   container.
+   2.https://www.youtube.com/watch?v=8r0CiLBM1o8
+   FarmBot Genesis is humanity's first open-source CNC farming machine designed for at-home automated food production.
+
 ***
 
 # Existing solutions to the given problem
