@@ -162,7 +162,6 @@ sl.no| Components|Application|Links
 9|stepper motor driver|To control the function of motor|https://www.amazon.in/L293D-Driver-Stepper-Shield-Arduino/dp/B01NA82N88?tag=googinhydr18418-21&tag=googinkenshoo-21&ascsubtag=_k_CjwKCAiAv9riBRANEiwA9Dqv1SzDUL0Nx2dZ33VK2tt5Whio24UTfeNx4Je31srG3KWb0i44F4tLgBoCbkwQAvD_BwE_k_&gclid=CjwKCAiAv9riBRANEiwA9Dqv1SzDUL0Nx2dZ33VK2tt5Whio24UTfeNx4Je31srG3KWb0i44F4tLgBoCbkwQAvD_BwE
 10|Potentiometer|To adjust the voltage|https://www.amazon.in/Generic-4pcs-Potentiometer-Electric-Guitar/dp/B011E9A6GS?tag=googinhydr18418-21&tag=googinkenshoo-21&ascsubtag=_k_CjwKCAiAv9riBRANEiwA9Dqv1THKrhHI-CtaQ05h5JKHkqD-EzjgLYV2pVGkVZkR44QxSFMpC-N4sRoCwEQQAvD_BwE_k_&gclid=CjwKCAiAv9riBRANEiwA9Dqv1THKrhHI-CtaQ05h5JKHkqD-EzjgLYV2pVGkVZkR44QxSFMpC-N4sRoCwEQQAvD_BwE
 11|2 channel relay|The relays can be used to switch higher voltage and current loads than a microcontroller can traditionally accomplish|https://robu.in/product/2-channel-isolated-5v-10a-relay-module-opto-coupler-arduino-pic-avr-dsp-arm/?gclid=CjwKCAiAv9riBRANEiwA9Dqv1ZtWAyw7jwq7_2V5cw_epjUBO-Btv2oN1cUdaw18aBfngXRFEGw6cRoCjgkQAvD_BwE
-
 12|10000 mAH power bank|To provide power to our bot|https://www.amazon.in/Mi-10000mAH-Li-Polymer-Power-Black/dp/B077RV8CCY/ref=sr_1_4?s=electronics&ie=UTF8&qid=1549216404&sr=1-4&keywords=mi+power+banks+10000mah+original
 [1]http://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot-project2.jpg
 
