@@ -58,7 +58,7 @@ supporter is connected at the back so that removed soil is covered.
 # DIY projects 
 ## 1. Seed spreading bot (by instuctables.com)
    https://www.instructables.com/id/Seed-Spreading-Robot/
-This bot is a good example of seed spreading machine. The robot consists of a funnel as the arrangement to pour seeds into a lower container. There we use a gear shaft such as bucket teeth to collect limited quantities of seeds and pour them into the soil in a stable manner in the right amount. The front of the robot consists of a folded plate that drags on the floor to make a groove in front of the machine before the seeds are poured into it. The back of the robot consists of a curved rod similar to the tail that is used again to pour the soil over the seeds planted covering them with earth. Thus, the system fully automated the seed seeding process using a mechanically robotic intelligent design system.
+*This bot is a good example of seed spreading machine. The robot consists of a funnel as the arrangement to pour seeds into a lower container. There we use a gear shaft such as bucket teeth to collect limited quantities of seeds and pour them into the soil in a stable manner in the right amount. The front of the robot consists of a folded plate that drags on the floor to make a groove in front of the machine before the seeds are poured into it. The back of the robot consists of a curved rod similar to the tail that is used again to pour the soil over the seeds planted covering them with earth. Thus, the system fully automated the seed seeding process using a mechanically robotic intelligent design system.
 # Components
 ### 1. Arduino 
 fig 1.a shows Arduino board which is the controller for the whole assembly. It consists of Atmega328 microcontroller.
