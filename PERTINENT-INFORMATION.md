@@ -70,6 +70,7 @@ This bot is a good example of seed spreading machine. The robot consists of a fu
   2.Seed Planting Mechanism
     standard servo motor coupled with a 96 mm TETRIX MAX Flat element i. After the bot dug the trench, planting seeds could begin. The seeds were stored behind this mechanism and were dropped as the robot moved along.
 ![](https://blog.pitsco.com/hs-fs/hubfs/Seeding-Bot-640-0617.jpg?width=640&height=444&name=Seeding-Bot-640-0617.jpg)
+https://blog.pitsco.com/blog/planting-seeds-with-robotics
 # Components
 ### 1. Arduino 
 fig 1.a shows Arduino board which is the controller for the whole assembly. It consists of Atmega328 microcontroller.
