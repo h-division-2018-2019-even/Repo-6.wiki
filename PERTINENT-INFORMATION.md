@@ -12,7 +12,7 @@ a system  We can control the speed of the DC motor which is an electrical compon
 ## WIKIPEDIA
 ![](https://upload.wikimedia.org/wikipedia/commons/5/5e/FarmBot_Genesis_Seed_Injection.jpg)
 The Farm Bot Genesis(Name of seed sowing bot) is able to plant over 30 different crops including potatoes, peas, squash, artichokes and chard in an area of 2.9 meters × 1.4 meters with a maximum plant height of 0.5 meters. It can cultivate a variety of crops within same area at the same time and is able to operate indoors, outdoors and covered areas. The Farm bot Genesis can perform almost all processes prior to harvesting including sowing, mechanical weed control. It requires electricity, an internet connection. The Farm Bot Genesis is able to gather data to take into account factors such as age of the plant and local weather conditions from both local sensors and external data from the internet.
-
+https://en.wikipedia.org/wiki/FarmBot
 
 ***
 
