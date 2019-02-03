@@ -165,9 +165,4 @@ sl.no| Components|Application|Links
 12|10000 mAH power bank|To provide power to our bot|https://www.amazon.in/Mi-10000mAH-Li-Polymer-Power-Black/dp/B077RV8CCY/ref=sr_1_4?s=electronics&ie=UTF8&qid=1549216404&sr=1-4&keywords=mi+power+banks+10000mah+original
 
 ***
-![]([1]http://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot-project2.jpg)
-
-
-
-
 ***
