@@ -144,9 +144,9 @@ A microcontroller (MCU for microcontroller unit, or UC for μ-controller) is a s
 * chain & bearings 
 
 ### Components classifies as electronic & mechanical
-sl.no| components used (electronics)|components used (mechanical)|application
+sl.no| Components|Application|Links
 -|-|-|-
-1|Arduino|wheels pulley|wheels are used for the feasible movement of the bot
+1|wheels pulley|wheels are used for the feasible movement of the bot|https://www.banggood.in/One-Pair-34mm-Wheels-for-N20-Motor-Arduino-Smart-Robot-Car-p-1380701.html?rmmds=search&cur_warehouse=CN
 -|-|-|-
 2|Microcontroller|chain|chain is a serial assembly of connected pieces, called links, typically made of metal
 -|-|-|-
