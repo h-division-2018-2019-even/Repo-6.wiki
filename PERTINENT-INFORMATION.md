@@ -146,17 +146,17 @@ A microcontroller (MCU for microcontroller unit, or UC for μ-controller) is a s
 ### Components classifies as electronic & mechanical
 sl.no| Components|Application|Links
 -|-|-|-
-1|wheels pulley|wheels are used for the feasible movement of the bot|https://www.banggood.in/One-Pair-34mm-Wheels-for-N20-Motor-Arduino-Smart-Robot-Car-p-1380701.html?rmmds=search&cur_warehouse=CN   https://www.banggood.in/116-Caterpillar-Chain-Track-Pedrail-Wheel-For-Arduino-T100-T400-DIY-RC-Toy-Tank-Crawler-Chassis-p-1065266.html?rmmds=search&cur_warehouse=CN
+1|wheels pulley|wheels are used for the feasible movement of the bot|https://www.banggood.in/One-Pair-34mm-Wheels-for-N20-Motor-Arduino-Smart-Robot-Car-p-1380701.html?rmmds=search&cur_warehouse=CN   
 -|-|-|-
-2|Microcontroller|chain|chain is a serial assembly of connected pieces, called links, typically made of metal
+2|Chain|Chain is a serial assembly of connected pieces, called links, typically made of metal|https://www.banggood.in/116-Caterpillar-Chain-Track-Pedrail-Wheel-For-Arduino-T100-T400-DIY-RC-Toy-Tank-Crawler-Chassis-p-1065266.html?rmmds=search&cur_warehouse=CN
 -|-|-|-
-3| IR sensor|bearings|A bearing is a machine element that constrains relative motion to only the desired motion,and reduces friction between moving parts.
+3|Bearings|A bearing is a machine element that constrains relative motion to only the desired motion,and reduces friction between moving parts.|https://www.banggood.in/10pcs-693ZZ-3x8x4mm-Ball-Bearings-Miniature-Double-Shielded-Ball-Bearings-p-1147455.html?rmmds=search&cur_warehouse=CN
 -|-|-|-
-4|stepper motor driver|seed container|seeds are kept
+4|Seed container|seeds are kept|
 -|-|-|-
-5|servomotor|-|-
+5|servomotor| for precise control of angular or linear position, velocity and acceleration.|https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwie7Mq8iqDgAhUYHisKHYrQAmYYABAYGgJzZg&ohost=www.google.com&cid=CAESEeD2vWmq2LeoHNGBiROBF49L&sig=AOD64_0VOaI7YHHvVEbelTkJSwKW3JF5_A&ctype=5&q=&ved=0ahUKEwiNh8W8iqDgAhVLKo8KHbd0A1oQ9aACCK8C&adurl=
 -|-|-|-
-
+6|https://www.amazon.in/Easy-Electronics-ARDUINO-MEGA-Cable/dp/B07F44YK11/ref=sr_1_2?ie=UTF8&qid=1549214914&sr=8-2&keywords=arduino+mega+2560|
 
 
 ***
