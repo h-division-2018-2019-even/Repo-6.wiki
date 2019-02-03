@@ -43,7 +43,7 @@ https://in.video.search.yahoo.com/video/play;_ylt=AwrPhtt5n1FcixUAc5PmHAx.;_ylu=
 fig.2
 ### 4.automatic seeds seeder/vegetable seeds planting machine/agriculture seeder machine
  The machine is equipped with 7.5 horsepower gasoline engine as the driving force to ensure strong power.variable speed adjustment, multi gear optional, easy to use.the front and rear double power, stronger power, not easy to slip.
-random adjustment of plant distance, row distance and depth.the clock is accurate, can achieve one hole, one grain, accuracy 99%.It is suitable for precise seeding of all small grains of vegetables, flowers, grains and Chinese medicin
+random adjustment of plant distance, row distance and depth.the clock is accurate, can achieve one hole, one grain, accuracy 99%.It is suitable for precise seeding of all small grains of vegetables, flowers, grains and Chinese medicine
 ![](http://sc01.alicdn.com/kf/HTB1WKLYHFXXXXXcXXXXq6xXFXXXq/automatic-seeds-seeder-vegetable-seeds-planting-machine.jpg)
 
 ### 5.Solar Powered Seed Sowing and Pesticide Spraying Farmingbot with Wireless Control 
@@ -122,16 +122,16 @@ A microcontroller (MCU for microcontroller unit, or UC for μ-controller) is a s
 * DC stepper Motor 
 * wire stripper
 * jumper wire 
-* adaptor
+* adapter
 * potentiometer
 * 2 channel relay
 * shaft
 * chain & bearings 
 
 ### Components classifies as electronic & mechanical
-sl.no| components used (electronics)|components used (mechanical)|appication
+sl.no| components used (electronics)|components used (mechanical)|application
 -|-|-|-
-1|Arduino|wheels pully|wheels are used for the feasible movement of the bot
+1|Arduino|wheels pulley|wheels are used for the feasible movement of the bot
 -|-|-|-
 2|Microcontroller|chain|chain is a serial assembly of connected pieces, called links, typically made of metal
 -|-|-|-
