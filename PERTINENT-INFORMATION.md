@@ -34,7 +34,8 @@ https://r.search.yahoo.com/_ylt=AwrPhOrlnVFcZCUA7BO7HAx.;_ylu=X3oDMTBzc200aHJzBG
 
 
 ### 3.Automatic solar operated seed sowing machine .
-https://in.video.search.yahoo.com/video/play;_ylt=AwrPhtt5n1FcixUAc5PmHAx.;_ylu=X3oDMTBzNWN0ZjRuBHNlYwNzcgRzbGsDdmlkBHZ0aWQDBGdwb3MDMjY-?p=automated+seed+sowing+boots&vid=4c51ec518d747939f8ff80e8efd78302&turl=https%3A%2F%2Ftse2.mm.bing.net%2Fth%3Fid%3DOVP.42Lfi6UGZjVYh27AlU5mKwEsDh%26pid%3D15.1%26h%3D225%26w%3D300%26c%3D7%26rs%3D1&rurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DIuBFcKwBQbI&tit=Automatic+solar+operated+seed+sowing+machine&c=25&h=225&w=300&l=126&sigr=11bjm5dc9&sigt=11cukj8hb&sigi=12ruf695u&age=1499715446&fr2=p%3As%2Cv%3Av&fr=mcafee&tt=b
+ This machine’s solar panel is used to capture solar energy and then it is converted into electrical energy which in turn is used to charge 12V battery, which then gives the necessary power to a shunt wound DC motor. This power is then transmitted to the DC motor to drive the wheels. And to further reduction of labor dependency, IR sensors are used to maneuver robot in the field. Here 4 post sensors are used to define the territory and robot senses the track length and pitch for movement from line to line. Seed sowing and digging robot will move on different ground contours and performs digging, sow the seed and water the ground after closing.
+https://www.youtube.com/watch?v=IuBFcKwBQbI&t=49s
 
 ![](https://tse3.mm.bing.net/th?id=OIP.ixSE97d7sqvIovmeaRUO6QHaFj&pid=15.1&P=0&w=216&h=162)
                                     
