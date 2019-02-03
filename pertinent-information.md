@@ -9,6 +9,8 @@ a system  We can control the speed of the DC motor which is an electrical compon
 
 ***
 # INFORMATION SOURCES
+## 2.WIKIPEDIA
+![](https://upload.wikimedia.org/wikipedia/commons/5/5e/FarmBot_Genesis_Seed_Injection.jpg)
 
 
 ***
