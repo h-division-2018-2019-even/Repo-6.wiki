@@ -5,12 +5,13 @@ Agriculture is the backbone of Indian economy. Planting is the most important pr
 
 # Need
 As we are interested in Embedded Electronics & automated based projects and there are many advantages of the embedded  
-a system  We can control the speed of the DC motor which is an electrical component & usea the source coding. We are motivated for doing this project because it is an automated,which involves all the streams of enggineering like software,electronics,mechanical,robotics  and here we get to deal with the controller, its interfacing with the dc motors, interfacing with the ultrasonic sensor, a linear actuator which is used for opening and closing of the valve required for the dispensing of seeds and so on.
+a system  We can control the speed of the DC motor which is an electrical component & usea the source coding. We are motivated for doing this project because it is an automated,which involves all the streams of engineering like software,electronics,mechanical,robotics  and here we get to deal with the controller, its interfacing with the dc motors, interfacing with the ultrasonic sensor, a linear actuator which is used for opening and closing of the valve required for the dispensing of seeds and so on.
 
 ***
 # INFORMATION SOURCES
 ## WIKIPEDIA
 ![](https://upload.wikimedia.org/wikipedia/commons/5/5e/FarmBot_Genesis_Seed_Injection.jpg)
+The Farm Bot Genesis(Name of seed sowing bot) is able to plant over 30 different crops including potatoes, peas, squash, artichokes and chard in an area of 2.9 meters × 1.4 meters with a maximum plant height of 0.5 meters. It can cultivate a variety of crops within same area at the same time and is able to operate indoors, outdoors and covered areas. The Farm bot Genesis can perform almost all processes prior to harvesting including sowing, mechanical weed control. It requires electricity, an internet connection. The Farm Bot Genesis is able to gather data to take into account factors such as age of the plant and local weather conditions from both local sensors and external data from the internet.
 
 
 ***
@@ -46,10 +47,10 @@ fig.2
 random adjustment of plant distance, row distance and depth.the clock is accurate, can achieve one hole, one grain, accuracy 99%.It is suitable for precise seeding of all small grains of vegetables, flowers, grains and Chinese medicine
 ![](http://sc01.alicdn.com/kf/HTB1WKLYHFXXXXXcXXXXq6xXFXXXq/automatic-seeds-seeder-vegetable-seeds-planting-machine.jpg)
 
-### 5.Solar Powered Seed Sowing and Pesticide Spraying Farmingbot with Wireless Control 
-The farmingbot will be started through the initialization of Bluetooth HC-05 module and configuration of android application developed. After
+### 5.Solar Powered Seed Sowing and Pesticide Spraying Farming bot with Wireless Control 
+The farming bot will be started through the initialization of Bluetooth HC-05 module and configuration of android application developed. After
 that robot can start moving forward and performs various operations like digging, seed sowing, closing the pit, pesticide
-spraying. The digging operation is performed by the sharp pointed iron plough is attached on the front of farmingbot and
+spraying. The digging operation is performed by the sharp pointed iron plough is attached on the front of farming bot and
 supporter is connected at the back so that removed soil is covered.
 
 ***
@@ -65,7 +66,7 @@ It is a flexible, small, complete, and breadboard friendly. In order to load new
 Fig 1.a
 
 ### 2.Digital compass sensor 
-Digital compass sensor is used for determining exact 900 rotation of farmingbot if we need to rotate in right or left direction. It includes high-resolution series magneto-resistive sensors plus an ASIC containing amplification, automatic degaussing strap drivers, offset cancellation, and a 12-bit ADC that enables 1° to 2° compass heading accuracy. It uses I2C serial bus which allows for easy interface.
+Digital compass sensor is used for determining exact 900 rotation of farming bot if we need to rotate in right or left direction. It includes high-resolution series magneto-resistive sensors plus an ASIC containing amplification, automatic degaussing strap drivers, offset cancellation, and a 12-bit ADC that enables 1° to 2° compass heading accuracy. It uses I2C serial bus which allows for easy interface.
 ![Fig 1.b](http://img.dxcdn.com/productimages/sku_198733_1.jpg)
 Fig 1.b
 
