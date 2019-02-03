@@ -56,8 +56,9 @@ supporter is connected at the back so that removed soil is covered.
 ***
                                              
 # DIY projects 
-
-## Components
+## 1. Seed spreading bot (by instuctables.com)
+  
+# Components
 ### 1. Arduino 
 fig 1.a shows Arduino board which is the controller for the whole assembly. It consists of Atmega328 microcontroller.
 It is a flexible, small, complete, and breadboard friendly. In order to load new code, on to the board one can simply use a USB cable. The pin configuration of this board
