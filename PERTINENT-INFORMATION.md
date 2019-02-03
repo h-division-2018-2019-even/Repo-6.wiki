@@ -85,6 +85,10 @@ This bot is a good example of seed spreading machine. The robot consists of a fu
     standard servo motor coupled with a 96 mm TETRIX MAX Flat element i. After the bot dug the trench, planting seeds could begin. The seeds were stored behind this mechanism and were dropped as the robot moved along.
 ![](https://blog.pitsco.com/hs-fs/hubfs/Seeding-Bot-640-0617.jpg?width=640&height=444&name=Seeding-Bot-640-0617.jpg)
 https://blog.pitsco.com/blog/planting-seeds-with-robotics
+ ##Automated seed sowing agribot using arduino(ieee xplore.org)
+ In this machine, solar panel is used to capture solar energy and then it is converted into electrical energy which is used to charge battery, which then gives the necessary power to a shunt wound DC motor. Ultrasonic Sensor and Digital Compass Sensor are used with the help of Wi-Fi interface operated on Android Application to  robot in the field.
+https://ieeexplore.ieee.org/document/7754380
+***
 # Components
 ### 1. Arduino 
 fig 1.a shows Arduino board which is the controller for the whole assembly. It consists of Atmega328 microcontroller.
