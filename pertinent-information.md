@@ -50,7 +50,24 @@ supporter is connected at the back so that removed soil is covered.
 ***
                                              fig.3
 # DIY projects 
+
+## Components
+### 1. Arduino mega Board
+fig 1.a shows Arduino Uno board which is the controller for the whole assembly. It consists of Atmega328 microcontroller.
+It is a flexible, small, complete, and breadboard friendly. In order to load new code, on to the board one can simply use a USB cable. The pin configuration of this board
+
+![fig 1.a](https://tse1.mm.bing.net/th?id=OIP._fZkyOkmLYTX4dddYMgi5QHaHa&pid=15.1&P=0&w=300&h=300)
+### 2.Digital compass sensor 
+Digital compass sensor is used for determining exact 900 rotation of farmingbot if we need to rotate in right or left direction. It includes high-resolution series magneto-resistive sensors plus an ASIC containing amplification, automatic degaussing strap drivers, offset cancellation, and a 12-bit ADC that enables 1° to 2° compass heading accuracy. It uses I2C serial bus which allows for easy interface.
+![Fig 1.b](http://img.dxcdn.com/productimages/sku_198733_1.jpg)
+
+### 3 DC Motor Driver
+A DC motor is an electromechanical device that converts electrical energy that can be used to perform movement of
+farmingbot chassis with the help of L293D IC. It is a dual DC motor Controller. Farmingbot requires 60 rpm motors so that
+torque given by it will withstand the complete weight of whole assembly. In [5] author demonstrated that as power
+required to run the motors through Arduino is not enough,L293D driver IC is able to achieve the current rating issues.
 [1]http://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot-project2.jpg
+
 
 
 
