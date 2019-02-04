@@ -41,7 +41,7 @@ Question such as|This question will help the designer to
 -|-
 5.the path of the bot?|Hardened soil & farm.
 -|-
-6.signals the bot should transmit|It should indicate when the conainer gets emptied.
+6.signals the bot should transmit|It should indicate when the container gets emptied.
 -|-
 7.weight of the bot|2-2.5 kg.
 -|-
