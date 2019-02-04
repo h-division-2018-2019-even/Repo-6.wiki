@@ -77,10 +77,7 @@ The bot should be easy to use i.e. the bot can be operated by an illiterate pers
 * Illiterate person (it should be user friendly
 * seed container 100 grams
 * budget 4000 rupees only.
-* It should beep when it reaches the dead end 
-* move on Hardened soil & farm.
-* It should indicate when the conainer gets emptied
-*  weight2-2.5 kg.
+* weight2-2.5 kg.
 * 30*20cm in dimension & 1 feet height.
 ### Problem definition 1.2 
 
