@@ -17,7 +17,7 @@ Question such as|This question will help the designer to|catagory
 8.What  should be the capacity of the seed container|100 grams|constraints
 9.What indication it is expected to give ?|It should indicate with the beep when it reaches the dead end.|function
 10.Should give a signal when the seed gets finished in the container?|Yes, it should give a signal|function
-11. What are the other task is the bot expected to do other than seed sowing?|Identify the range.|function
+11.What are the other task is the bot expected to do other than seed sowing?|Identify the range.|function
 12.Where is the bot is expected to move on ?|On the hardened soil & farm.|function
 
 ### The information through the basic survey & customers interaction & arrive at requirements 
@@ -91,13 +91,12 @@ The capacity of the seed container should be 100 grams. Type of crop grown is ri
 * set the target 
 * move on Hardened soil & farm.
 * It should indicate when the container gets emptied
-
+* bot should indicate the completion of the task
 
 
  ### Problem definition version 1.3 
 
-The data input is provided to the microcontroller, which is mounted in the machine to processes the input data. Depending on the pitch, the machine then moves through the distance specified in the pitch. The distance can be calculated using rotary encoders.It should be able to move on any path.It will indicate when the seed container is empty  When the machine stops the microcontroller signals the seed sowing mechanism to sow the seed at a specified pitch.
-This bot can be added with other sensors such as soil pH sensors and temperature and humidity sensors which are other factors in farming. 
+The data input is provided to the microcontroller, which is mounted in the machine to processes the input data. Depending on the pitch, the machine then moves through the distance specified in the pitch. The distance can be calculated using rotary encoders.It should be able to move on any path.It will indicate when the seed container is empty .This bot can be added with other sensors such as soil pH sensors and temperature and humidity sensors which are other factors in farming. 
 
 
 
