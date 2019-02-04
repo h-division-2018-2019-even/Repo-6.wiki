@@ -190,7 +190,7 @@ sl.no| Components|Application|Links
 12|10000 mAH power bank|To provide power to our bot|https://www.amazon.in/Mi-10000mAH-Li-Polymer-Power-Black/dp/B077RV8CCY/ref=sr_1_4?s=electronics&ie=UTF8&qid=1549216404&sr=1-4&keywords=mi+power+banks+10000mah+original[21]
 -|-|-|-
 13|Breadboard|It is a construction base on which connections can be made|https://www.flipkart.com/robocraze-400-point-half-breadboard/p/itmf28mvchyyswgn?gclid=CjwKCAiAv9riBRANEiwA9Dqv1U-YzsApYggQia2zR6J_9g6Vw7YcKP3CwNyFa8ntj7vIkEqdGSBscRoCuFsQAvD_BwE&pid=ETYF28A6HRQFEH2Z&lid=LSTETYF28A6HRQFEH2ZGTQO7B&marketplace=FLIPKART&cmpid=content_learning-toy_8965229628_gmc_pla&tgi=sem,1,G,11214002,g,search,,301302884581,1o4,,,c,,,,,,,&ef_id=CjwKCAiAv9riBRANEiwA9Dqv1U-YzsApYggQia2zR6J_9g6Vw7YcKP3CwNyFa8ntj7vIkEqdGSBscRoCuFsQAvD_BwE:G:s&s_kwcid=AL!739!3!301302884581!!!g!297659526158![22]
-
+14|Adapter |Used to supply power to microcontroller |https://robu.in/product/smps-power-adaptor-12v1a-power-supply/?gclid=CjwKCAiAv9riBRANEiwA9Dqv1asfRHwwuwxDbP69SJp7lXeZEAUQ2TU1wV6lczyV93Fp-PZXRVEw2xoCiIwQAvD_BwE
 ***
 ***
 # References
