@@ -111,7 +111,7 @@ The bot should be easy to use i.e. the bot can be operated by an illiterate pers
 * 30*20cm in dimension & 1 feet height.
 ### Problem definition 1.2 
 
-The capacity of the seed container should be 100 grams. Type of crop grown is rice; the budget for the bot is 4000 rupees. The bot is expected to be of 1ft height & 30*20 dimensions & up to 2 kg weight. It should indicate with the beep when it reaches the dead end.
+The capacity of the seed container should be 100 grams. Type of crop grown is rice; the budget for the bot is 4000 rupees. The bot is expected to be of 1ft height & 30*20cm dimensions & up to 2 kg weight. It should indicate with the beep when it reaches the dead end.
 
 ### Identify the function 
 
