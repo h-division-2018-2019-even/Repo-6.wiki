@@ -98,6 +98,7 @@ Fig 1.a
 
 ### 2.Digital compass sensor 
 Digital compass sensor is used for determining exact 900 rotation of farming bot if we need to rotate in right or left direction. It includes high-resolution series magneto-resistive sensors plus an ASIC containing amplification, automatic degaussing strap drivers, offset cancellation, and a 12-bit ADC that enables 1° to 2° compass heading accuracy. It uses I2C serial bus which allows for easy interface.
+
 ![Fig 1.b](http://img.dxcdn.com/productimages/sku_198733_1.jpg)
 Fig 1.b
 
