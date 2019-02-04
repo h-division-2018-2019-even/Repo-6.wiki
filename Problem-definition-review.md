@@ -5,20 +5,20 @@
 ### clients : guide
 ### designers:
 
-Question such as|This question will help the designer to
-
-1.How many types of seed you’re expecting you will be sowing using the bot ?|minimum Three types of seed.|
-2.Who should be able to operate this bot ?|Even an illiterate person should be able to operate this (it should be user-friendly)
-3.What are the other task is the bot expected to do other than seed sowing ?|Identify the range.
-4.What size is bot expected to be?|The bot is expected to be of 1ft height & 30*20cm dimension & up to 2 kg weight .
-5.Would the machine is expected to facilitate the drop of fertilizer?|For of now no
-6.Type of crop you want to grow?|minimum three types (especially Rice).
-8.How much the bot can cost ?|less than 4000 rupees
-9.What  should be the capacity of the seed container|100 grams 
-10.What indication it is expected to give ?|It should indicate with the beep when it reaches the dead end.
-11.Should give a signal when the seed gets finished in the container?|Yes, it should give a signal
-12. 
-Where is  the bot is expected to move on ?|On the hardened soil & farm.
+Question such as|This question will help the designer to|catagory
+-|-|-
+1.How many types of seed you’re expecting you will be sowing using the bot ?|minimum Three types of seed.|clients objective
+2.Who should be able to operate this bot ?|Even an illiterate person should be able to operate this (it should be user-friendly)|clients objective
+3.Type of crop you want to grow?|minimum three types (especially Rice).|clients objective
+4.What size is bot expected to be?|The bot is expected to be of 1ft height & 30*20cm dimension|constraints
+5.wieght of the bot?|upto 2 kg|constraints
+6.Would the machine is expected to facilitate the drop of fertilizer?|For of now no|function
+7.How much the bot can cost ?|less than 4000 rupees|constraints
+8.What  should be the capacity of the seed container|100 grams|constraints
+9.What indication it is expected to give ?|It should indicate with the beep when it reaches the dead end.|function
+10.Should give a signal when the seed gets finished in the container?|Yes, it should give a signal|function
+11. What are the other task is the bot expected to do other than seed sowing ?|Identify the range.|function
+Where is  the bot is expected to move on ?|On the hardened soil & farm.|function
 
 ### The information through the basic survey & customers interaction & arrive at requirements 
 **Observation & from Litsurvey**|**Requirements** 
@@ -32,10 +32,15 @@ step1:purpose the list of design objective.
 
 S.NO|OBJECTIVES 
 01|interactive seed sowing bot.
+-|-
 02|user-friendly.
+-|-
 03|accuracy 
+-|-
 04|remote range 
+-|-
 05|capacity
+
 06|cost efficient
 
 
@@ -44,6 +49,7 @@ S.NO|OBJECTIVES
 
 
 Objectives| User-friendly | Range | Capacity | accuracy | Cost efficient | Total
+-|-|-|-|-|-|-
 Userfriendly | xxxx | 0 | 0 | 0 | 0 | 0
 range| 1 | xxxx | 0 | 0 | 0 | 1
 capacity | 1 | 1 | xxxx | 0 | 0 | 2
