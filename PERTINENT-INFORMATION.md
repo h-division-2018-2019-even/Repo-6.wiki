@@ -4,8 +4,7 @@ Agriculture is the backbone of Indian economy. Planting is the most important pr
 ***
 
 # Need
-As we are interested in Embedded Electronics & automated based projects and there are many advantages of the embedded  
-a system  We can control the speed of the DC motor which is an electrical component & usea the source coding. We are motivated for doing this project because it is an automated,which involves all the streams of engineering like software,electronics,mechanical,robotics  and here we get to deal with the controller, its interfacing with the dc motors, interfacing with the ultrasonic sensor, a linear actuator which is used for opening and closing of the valve required for the dispensing of seeds and so on.
+As we are interested in Embedded Electronics & automated based projects and there are many advantages of the embedded a system  We can control the speed of the DC motor which is an electrical component & uses the source coding. We are motivated for doing this project because it is an automated,which involves all the streams of engineering like software,electronics,mechanical,robotics  and here we get to deal with the controller, its interfacing with the dc motors, interfacing with the ultrasonic sensor, a linear actuator which is used for opening and closing of the valve required for the dispensing of seeds and so on.
 
 ***
 # INFORMATION SOURCES
