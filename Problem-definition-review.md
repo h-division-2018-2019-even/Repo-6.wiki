@@ -4,79 +4,52 @@
  Planting is the most important process in agriculture. It is a very exhausting and slow process that requires a lot of human effort. Here we propose the design and manufacture of a fully automatic seed sowing bot that automates this task.Also the unskilled farmer can be easily operated automatic seed sowing system.In this project we are focused on seed sowing processes and a attempt to solve the problem.
 
 Question such as|This question will help the designer to
--|-
-1.What will should be the capacity of the seed container|100 grams 
--|-
+
+1.What  should be the capacity of the seed container|100 grams 
 2.How many types of seed you’re expecting you will be sowing using the bot ?|Three types of seed.
--|-
-3.What are the other task is the bot expected to do other than seed sowing ?|Automated indication.
--|-
-4.What shape & size is bot expected to be?|The bot is expected to be of 1ft height & 30*20cm dimension & up to 2 kg weight .
--|-
-5.Would the machine is expected to facilitate the drop of fertilizer?|For of now no.
--|-
-6.Where is  the bot is expected to move ?|On the hardened soil & farm.
--|-
-8.How much the bot can cost ?|4000 rupees
--|-
-9.Type of crop you want to grow?|Rice.
--|-
+3.What are the other task is the bot expected to do other than seed sowing ?|Identify the range.
+4.What size is bot expected to be?|The bot is expected to be of 1ft height & 30*20cm dimension & up to 2 kg weight .
+5.Would the machine is expected to facilitate the drop of fertilizer?|For of now no
+6.Where is  the bot is expected to move on ?|On the hardened soil & farm.
+8.How much the bot can cost ?|less than 4000 rupees
+9.Type of crop you want to grow?|minimum three types (especially Rice).
 10.What indication it is expected  to give ?|It should indicate with the beep when it reaches the dead end.
--|-
-11.Should give a signal when the seed gets finished in the container?|Yes, it should give a signal.
--|-
+11.Should give a signal when the seed gets finished in the container?|Yes, it should give a signal
 12.Who should be able to operate this bot ?|Even a illiterate person should be able to operate this (it should be user friendly)
--|-
 
 ### The information through the basic survey & customers interaction & arrive at requirements 
 **Observation & from Litsurvey**|**Requirements** 
 -|-
-1.The user who is going to use|Illiterate person (it should be user friendly.
--|-
+1.the illitrate person should be able to use it| user friendly.
 2.the capacity of the seed container|100 grams.
--|-
 3.cost of the bot|4000 rupees only.
--|-
 4.sensors on the bot|It should beep when it reaches the dead end .
--|-
 5.the path of the bot?|Hardened soil & farm.
--|-
 6.signals the bot should transmit|It should indicate when the container gets emptied.
--|-
 7.weight of the bot|2-2.5 kg.
--|-
 8.size & height|30*20cm in dimension & 1ft feet height.
--|-
+
 
 ### 1.1	identify the clients objectives .
-**step1:**porpose th list of design objective.
+step1:porpose th list of design objective.
 
 S.NO|OBJECTIVES 
--|-
-01|To design and fabricate smart seed sowing machine.
--|-
-02|Make this smart machine economical user friendly.
--|-
-03|To implement functionality of adding seeds to be sowed using keypad.
--|-
-04|Automated bot.
--|-
+01|interactive seed sowing bot.
+02|user-friendly.
+03|stable
+04|portable 
+
 
 ### 1.2   Prioritize the identified design objectives
 **pair-wise camparison  chart PCC**
 
 Objectives|User-friendly|size|capacity|Signal-transmissions|Operating-system(controllers).
--|-|-|-|-|-
 User friendly|xxxx|0|0|0|0
--|-|-|-|-|-
  size|1|xxxx|0|0|0
--|-|-|-|-|-
 capacity|1|1|xxxx|0|0
--|-|-|-|-|-
 Signal-transmissions|1|1|1|xxxx|0
--|-|-|-|-|-
 Operating-system(controllers)|1|1|1|1|xxxx
--|-|-|-|-|-
+
 
 ### Rank the objectives.
 
@@ -114,10 +87,10 @@ The bot should be easy to use i.e. the bot can be operated by an illiterate pers
 The capacity of the seed container should be 100 grams. Type of crop grown is rice; the budget for the bot is 4000 rupees. The bot is expected to be of 1ft height & 30*20cm dimensions & up to 2 kg weight. It should indicate with the beep when it reaches the dead end.
 
 ### Identify the function 
+* It should beep when it reaches the dead end 
+* move on Hardened soil & farm.
+* It should indicate when the conainer gets emptied
 
-* Operating system i.e controllers 
-* Signal transmissing 
-* Automated indication 
 
  ### Problem definition version 1.3 
 
