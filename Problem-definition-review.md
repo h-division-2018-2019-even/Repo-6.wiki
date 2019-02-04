@@ -42,6 +42,7 @@ S.NO|OBJECTIVES
 ### 1.2   Prioritize the identified design objectives
 **pair-wise camparison  chart PCC**
 
+
 Objectives|User-friendly|range|capacity|accuracy|cost efficient|total.
 User friendly|xxxx|0|0|0|0|0
 range|1|xxxx|0|0|0|1
