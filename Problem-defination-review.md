@@ -11,7 +11,7 @@ Question such as|This question will help the designer to
 -|-
 3.What are the other task is the bot expected to do other than seed sowing ?|Automated indication.
 -|-
-4.What shape & size is bot expected to be?|The bot is expected to be of 1ft height & 30*20 dimension & up to 2 kg weight .
+4.What shape & size is bot expected to be?|The bot is expected to be of 1ft height & 30*20cm dimension & up to 2 kg weight .
 -|-
 5.Would the machine is expected to facilitate the drop of fertilizer?|For of now no.
 -|-
@@ -45,7 +45,7 @@ Question such as|This question will help the designer to
 -|-
 7.weight of the bot|2-2.5 kg.
 -|-
-8.size & height|30*20 in dimension & 1 feet height.
+8.size & height|30*20cm in dimension & 1ft feet height.
 -|-
 
 ### 1.1	identify the clients objectives .
@@ -108,7 +108,7 @@ The bot should be easy to use i.e. the bot can be operated by an illiterate pers
 * move on Hardened soil & farm.
 * It should indicate when the conainer gets emptied
 *  weight2-2.5 kg.
-* 30*20 in dimension & 1 feet height.
+* 30*20cm in dimension & 1 feet height.
 ### Problem definition 1.2 
 
 The capacity of the seed container should be 100 grams. Type of crop grown is rice; the budget for the bot is 4000 rupees. The bot is expected to be of 1ft height & 30*20 dimensions & up to 2 kg weight. It should indicate with the beep when it reaches the dead end.
