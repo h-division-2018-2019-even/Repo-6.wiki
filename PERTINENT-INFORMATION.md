@@ -136,11 +136,6 @@ Stepper motor drivers are specifically designed to drive stepper motors, which a
 ![](https://tse2.mm.bing.net/th?id=OIP.SoKG7VLyvbaGQz3LXPM6OQHaHa&pid=15.1&P=0&w=300&h=300)
   Fig 1.j
 
-### 9.Microcontroller
-A microcontroller (MCU for microcontroller unit, or UC for μ-controller) is a small computer on a single integrated circuit. In modern terminology, it is similar to, but less sophisticated than, a system on a chip (SoC); an SoC may include a microcontroller as one of its components.
-
-![](https://tse1.mm.bing.net/th?id=OIP.j6txFGvvrfoKALERkhcuagHaHa&pid=15.1&P=0&w=300&h=300)
- Fig 1.k 
 
 ***
 ## List of components & sub-components:
