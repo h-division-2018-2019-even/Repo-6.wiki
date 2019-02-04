@@ -52,7 +52,7 @@ https://www.youtube.com/watch?v=IuBFcKwBQbI&t=49s[6]
 
 fig.2
 ### 3.automatic seeds seeder/vegetable seeds planting machine/agriculture seeder machine
- The machine is equipped with 7.5 horsepower gasoline engine as the driving force to ensure strong power.variable speed adjustment, multi gear optional, easy to use.the front and rear double power, stronger power, not easy to slip.
+ The machine is equipped with 0.5 horsepower gasoline engine as the driving force to ensure strong power.variable speed adjustment, multi gear optional, easy to use.the front and rear double power, stronger power, not easy to slip.
 random adjustment of plant distance, row distance and depth.the clock is accurate, can achieve one hole, one grain, accuracy 99%.It is suitable for precise seeding of all small grains of vegetables, flowers, grains and Chinese medicine
 ![](http://sc01.alicdn.com/kf/HTB1WKLYHFXXXXXcXXXXq6xXFXXXq/automatic-seeds-seeder-vegetable-seeds-planting-machine.jpg)
 
