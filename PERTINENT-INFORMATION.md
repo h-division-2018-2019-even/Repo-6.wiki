@@ -136,7 +136,7 @@ A servomotor is a rotary actuator or linear actuator that allows for precise con
 Stepper motor drivers are specifically designed to drive stepper motors, which are capable of continuous rotation with precise position control, even without a feedback system. Our stepper motor drivers offer adjustable current control and multiple step resolutions, and they feature built-in translators that allow a stepper motor to be controlled with simple step and direction inputs. These modules are generally basic carrier boards for a variety of stepper motor driver ICs that offer low-level interfaces like inputs for directly initiating each step. An external microcontroller is typically required for generating these low-level signals.
 
 ![](https://tse2.mm.bing.net/th?id=OIP.SoKG7VLyvbaGQz3LXPM6OQHaHa&pid=15.1&P=0&w=300&h=300)
-  Fig 1.j
+  Fig 1.i
 
 
 ***
