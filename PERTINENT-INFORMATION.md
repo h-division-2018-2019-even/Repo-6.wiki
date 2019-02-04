@@ -122,7 +122,7 @@ A light-emitting diode (LED) is a semiconductor light source that emits light wh
 Fig 1.f
 
 ### 6.servomotor
-A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors. Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system.
+A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors. Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system.
 
 ![](https://tse2.mm.bing.net/th?id=OIP.s3rzp_Vl_-UHgZoJvIBRogHaHa&pid=15.1&P=0&w=300&h=300)
                                      Fig 1.g
