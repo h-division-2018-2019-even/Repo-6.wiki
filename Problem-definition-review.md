@@ -2,79 +2,73 @@
 ## Seed sowing bot
 
  Planting is the most important process in agriculture. It is a very exhausting and slow process that requires a lot of human effort. Here we propose the design and manufacture of a fully automatic seed sowing bot that automates this task.Also the unskilled farmer can be easily operated automatic seed sowing system.In this project we are focused on seed sowing processes and a attempt to solve the problem.
+### clients : guide
+### designers:
 
 Question such as|This question will help the designer to
 
-1.What  should be the capacity of the seed container|100 grams 
-2.How many types of seed you’re expecting you will be sowing using the bot ?|Three types of seed.
+1.How many types of seed you’re expecting you will be sowing using the bot ?|minimum Three types of seed.|
+2.Who should be able to operate this bot ?|Even an illiterate person should be able to operate this (it should be user-friendly)
 3.What are the other task is the bot expected to do other than seed sowing ?|Identify the range.
 4.What size is bot expected to be?|The bot is expected to be of 1ft height & 30*20cm dimension & up to 2 kg weight .
 5.Would the machine is expected to facilitate the drop of fertilizer?|For of now no
-6.Where is  the bot is expected to move on ?|On the hardened soil & farm.
+6.Type of crop you want to grow?|minimum three types (especially Rice).
 8.How much the bot can cost ?|less than 4000 rupees
-9.Type of crop you want to grow?|minimum three types (especially Rice).
-10.What indication it is expected  to give ?|It should indicate with the beep when it reaches the dead end.
+9.What  should be the capacity of the seed container|100 grams 
+10.What indication it is expected to give ?|It should indicate with the beep when it reaches the dead end.
 11.Should give a signal when the seed gets finished in the container?|Yes, it should give a signal
-12.Who should be able to operate this bot ?|Even a illiterate person should be able to operate this (it should be user friendly)
+12. 
+Where is  the bot is expected to move on ?|On the hardened soil & farm.
 
 ### The information through the basic survey & customers interaction & arrive at requirements 
 **Observation & from Litsurvey**|**Requirements** 
 -|-
-1.the illitrate person should be able to use it| user friendly.
-2.the capacity of the seed container|100 grams.
-3.cost of the bot|4000 rupees only.
-4.sensors on the bot|It should beep when it reaches the dead end .
-5.the path of the bot?|Hardened soil & farm.
-6.signals the bot should transmit|It should indicate when the container gets emptied.
-7.weight of the bot|2-2.5 kg.
-8.size & height|30*20cm in dimension & 1ft feet height.
+1.user-friendly.|the an illiterate person should be able to use it
+2.upto 500 gms.|the capacity of the container should be a lot.
 
 
 ### 1.1	identify the clients objectives .
-step1:porpose th list of design objective.
+step1:purpose the list of design objective.
 
 S.NO|OBJECTIVES 
 01|interactive seed sowing bot.
 02|user-friendly.
-03|stable
-04|portable 
+03|accuracy 
+04|remote range 
+05|capacity
+06|cost efficient
 
 
 ### 1.2   Prioritize the identified design objectives
 **pair-wise camparison  chart PCC**
 
-Objectives|User-friendly|size|capacity|Signal-transmissions|Operating-system(controllers).
-User friendly|xxxx|0|0|0|0
- size|1|xxxx|0|0|0
-capacity|1|1|xxxx|0|0
-Signal-transmissions|1|1|1|xxxx|0
-Operating-system(controllers)|1|1|1|1|xxxx
+Objectives|User-friendly|range|capacity|accuracy|cost efficient|total.
+User friendly|xxxx|0|0|0|0|0
+range|1|xxxx|0|0|0|1
+capacity|1|1|xxxx|0|0|2
+accuracy|1|1|1|xxxx|1|4
+cost efficient|1|1|1|0|xxxx|3
 
 
 ### Rank the objectives.
-
-1.operating-system(controller)
-
-2.Signal-transmissions
-
+1.accuracy
+2.cost efficient 
 3.capacity
-
-4.size
-
-5.User-friendly.
+4.range
+5.user-friendly
 
 ### Identify the objectives
 
 * Minimum Three types of seed are expected to sow, 
-* Capable of  moving On the hardened soil & farm
-* User friendly 
+* 
+* User-friendly 
 
 ### Problem definition version 1.1
-The bot should be easy to use i.e. the bot can be operated by an illiterate person also. it should be able to move on the hardened soil. It should be capable to sow the diff types of seeds & it should able to send signal when the seed gets emptied in container. It should be under the given cost & of the desired height weight & size. 
+The bot should be easy to use i.e. the bot can be operated by an illiterate person also. it should be able to move on the hardened soil. It should be capable to sow the diff types of seeds & it should able to send signal when the seed gets emptied in the container. It should be under the given cost & of the desired height weight & size. 
 
 ### Identify the constraints 
 
-* Illiterate person (it should be user friendly
+* Illiterate person (it should be user friendly)
 * seed container 100 grams
 * budget 4000 rupees only.
 * weight2-2.5 kg.
@@ -86,13 +80,13 @@ The capacity of the seed container should be 100 grams. Type of crop grown is ri
 ### Identify the function 
 * It should beep when it reaches the dead end 
 * move on Hardened soil & farm.
-* It should indicate when the conainer gets emptied
+* It should indicate when the container gets emptied
 
 
  ### Problem definition version 1.3 
 
-The data input is provided to the microcontroller, which is mounted in the machine to processes the input data. Depending on the pitch, the machine then moves through the distance specified in the pitch. The distance can  is calculated using rotary encoders. When the machine covers the respective distance the machine stops to sow the seed. When the machine stops the microcontroller signals the seed sowing mechanism to sow the seed at specified pitch.
-This bot can be added with other sensors such as soil pH sensors and temperature and humidity sensors which are other factors in farming. The vehicle can be added with mechanism to remove the weeds.
+The data input is provided to the microcontroller, which is mounted in the machine to processes the input data. Depending on the pitch, the machine then moves through the distance specified in the pitch. The distance can be calculated using rotary encoders. When the machine covers the respective distance the machine stops to sow the seed. When the machine stops the microcontroller signals the seed sowing mechanism to sow the seed at a specified pitch.
+This bot can be added with other sensors such as soil pH sensors and temperature and humidity sensors which are other factors in farming. The vehicle can be added with a mechanism to remove the weeds.
 
 
 
