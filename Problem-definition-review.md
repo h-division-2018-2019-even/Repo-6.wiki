@@ -43,9 +43,10 @@ S.NO|OBJECTIVES
 **pair-wise camparison  chart PCC**
 
 
-Objectives|User-friendly|Range|Capacity|accuracy|Cost efficient|TotalUserfriendly|xxxx|0|0|0|0|0
-range|1|xxxx|0|0|0|1
-capacity|1|1|xxxx|0|0|2
+Objectives| User-friendly | Range | Capacity | accuracy | Cost efficient | Total
+Userfriendly | xxxx | 0 | 0 | 0 | 0 | 0
+range| 1 | xxxx | 0 | 0 | 0 | 1
+capacity | 1 | 1 | xxxx | 0 | 0 | 2
 accuracy|1|1|1|xxxx|1|4
 cost efficient|1|1|1|0|xxxx|3
 
