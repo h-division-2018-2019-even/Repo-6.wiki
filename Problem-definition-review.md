@@ -23,6 +23,7 @@ Question such as|This question will help the designer to|catagory
 10.Should give a signal when the seed gets finished in the container?|Yes, it should give a signal|function
 11.What are the other task is the bot expected to do other than seed sowing?|Identify the range.|function
 12.Where is the bot is expected to move on ?|On the hardened soil & farm.|function
+13.Should seed be covered by the soil ?|IT should depend on seed|function
 
 ### The information through the basic survey & customers interaction & arrive at requirements 
 **Observation & from Litsurvey**|**Requirements** 
