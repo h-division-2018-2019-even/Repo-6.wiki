@@ -95,6 +95,8 @@ The capacity of the seed container should be 100 grams. Type of crop grown is ri
 * It should indicate when the container gets emptied
 * Bot should indicate the completion of the task
 * Predict the time left.
+* Machine should sense and indicate the obstacles it come through.
+* Machine should change its direction if it comes through any fence or rocks.
 
  ### Problem definition version 1.3 
 
