@@ -54,15 +54,19 @@ Userfriendly | xxxx | 0 | 0 | 0 | 0 | 0
 range| 1 | xxxx | 0 | 0 | 0 | 1
 capacity | 1 | 1 | xxxx | 0 | 0 | 2
 accuracy|1|1|1|xxxx|1|4
-cost efficient|1|1|1|0|xxxx|3
+rugged |1|1|1|0|xxxx|3
 
 
 ### Rank the objectives.
 
 1.Accuracy
-2.Cost efficient 
+
+2.rugged 
+
 3.Capacity
+
 4.Range
+
 5.User-friendly
 
 ### Identify the objectives
@@ -73,9 +77,10 @@ cost efficient|1|1|1|0|xxxx|3
 * Capacity
 * Range
 * User-friendly
+* rugged
 
 ### Problem definition version 1.1
-The bot should be easy to use i.e. the bot can be operated by an illiterate person also. It should be capable to sow the diff types of seeds & it. It should be under the given cost & of the desired height weight & size. 
+The bot should be easy to use i.e. the bot can be operated by an illiterate person also. It should be capable to sow the diff types of seeds & it. It should be under the given cost & of the desired height weight & size.it should be stable enoogh to move on any surface i.e it should rugged.
 
 ### Identify the constraints 
 
@@ -84,11 +89,12 @@ The bot should be easy to use i.e. the bot can be operated by an illiterate pers
 * Less than  4000 rupees only.
 * Weight around 2-2.5 kg.
 * 30*20cm in dimension
-* Upto 1 feet height.
+* Up to 1 feet height.
+* minimum of three seeds
 
 ### Problem definition 1.2 
 
-The capacity of the seed container should be 100 grams. Type of crop grown is rice; the budget for the bot is 4000 rupees. The bot is expected to be of 1ft height & 30*20cm dimensions & up to 2 kg weight. It should indicate with the beep when it reaches the dead end.
+The capacity of the seed container should be 100 grams. Type of crop grown is ground nut; the budget for the bot is 4000 rupees. The bot is expected to be of 1ft height & 30*20cm dimensions & up to 2 kg weight. It should indicate with the beep when it reaches the dead end.
 
 ### Identify the function 
 * Seed sowing 
@@ -96,8 +102,10 @@ The capacity of the seed container should be 100 grams. Type of crop grown is ri
 * It should indicate when the container gets emptied
 * Bot should indicate the completion of the task
 * Predict the time left.
-* Sense and indicate the obstacles it come through.
+* Sense and indicate the obstacles it comes through.
 * Change its direction if it comes through any fence or rocks.
+* it should dig the soil before sowing the seed.
+* cover the soil after sowing the seed.
 
  ### Problem definition version 1.3 
 
