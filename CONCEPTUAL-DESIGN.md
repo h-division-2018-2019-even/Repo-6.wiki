@@ -1,1 +1,2 @@
-A
+### PROBLEM DEFINITION
+Build a seed sowing bot. The bot should be easy to use i.e. the bot can be operated by an illiterate person also. It should be capable to sow the minimum of three types of seeds mainly groundnut. It should be under the given cost i.e 4000 rs.  height weight & size.it should be stable enough to move on any surface i.e it should rugged.
