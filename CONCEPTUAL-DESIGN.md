@@ -6,7 +6,15 @@ Build a seed sowing bot. The bot should be easy to use i.e. the bot can be opera
 
 ## LIST OF MAIN FUNCTION
 
-![fn](https://user-images.githubusercontent.com/46991930/52735371-82d0fe00-2fed-11e9-8f2d-503c4461f221.PNG)
+*	Seed sowing
+*	Move on Hardened soil & farm.
+*	It should indicate when the container gets emptied
+*	Bot should indicate the completion of the task
+*	Sense and indicate the obstacles it comes through.
+*	Change its direction if it comes through any fence or rocks.
+*	It should dig the soil before sowing the seed.
+*	Cover the soil after sowing the seed.
+*	Sprinkle water after sowing the seed .
 
 
 
