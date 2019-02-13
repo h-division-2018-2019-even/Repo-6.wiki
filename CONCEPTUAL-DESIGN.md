@@ -16,5 +16,8 @@ Build a seed sowing bot. The bot should be easy to use i.e. the bot can be opera
 *	Cover the soil after sowing the seed.
 *	Sprinkle water after sowing the seed .
 
+## USER INTERACTION SYSTEM BEHAVIOR
+
+
 
 
