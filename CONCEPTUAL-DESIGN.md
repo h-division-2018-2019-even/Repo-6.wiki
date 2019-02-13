@@ -24,7 +24,7 @@ Build a seed sowing bot. The bot should be easy to use i.e. the bot can be opera
 
 ![functional tree](https://user-images.githubusercontent.com/46991241/52736524-0e4b8e80-2ff0-11e9-89d4-016db1fa0857.PNG)
 
-## GLASS BOX
+## GLASS BOX REPRESENTATION
 
 ![glass box](https://user-images.githubusercontent.com/46991241/52736771-ae091c80-2ff0-11e9-8f8e-b58883932da7.PNG)
 ## MORPHOLOGICAL CHART
@@ -33,4 +33,5 @@ Build a seed sowing bot. The bot should be easy to use i.e. the bot can be opera
 ![capture2](https://user-images.githubusercontent.com/46991241/52740710-a1d58d00-2ff9-11e9-995d-113ad2fe914b.PNG)
 ![capture3](https://user-images.githubusercontent.com/46991241/52741065-7ef7a880-2ffa-11e9-8cd7-4108f9092756.PNG)
 ## CONCEPT DESIGNS
+### Concept Design 1
 
