@@ -24,3 +24,6 @@ Build a seed sowing bot. The bot should be easy to use i.e. the bot can be opera
 
 ![functional tree](https://user-images.githubusercontent.com/46991241/52736524-0e4b8e80-2ff0-11e9-89d4-016db1fa0857.PNG)
 
+## GLASS BOX
+
+![glass box](https://user-images.githubusercontent.com/46991241/52736771-ae091c80-2ff0-11e9-8f8e-b58883932da7.PNG)
