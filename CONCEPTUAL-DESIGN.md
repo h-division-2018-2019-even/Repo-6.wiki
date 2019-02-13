@@ -20,6 +20,7 @@ Build a seed sowing bot. The bot should be easy to use i.e. the bot can be opera
 
 ![user](https://user-images.githubusercontent.com/46991241/52736166-3f778f00-2fef-11e9-89b8-f2263ba1f2e9.PNG)
 
+## FUNCTIONAL TREE
 
-
+![functional tree](https://user-images.githubusercontent.com/46991241/52736524-0e4b8e80-2ff0-11e9-89d4-016db1fa0857.PNG)
 
