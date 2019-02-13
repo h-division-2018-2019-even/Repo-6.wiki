@@ -4,3 +4,6 @@ Build a seed sowing bot. The bot should be easy to use i.e. the bot can be opera
 ##BLACK BOX REPRESENTATION
 ![black box](https://user-images.githubusercontent.com/46991930/52734704-e5c19580-2feb-11e9-9d05-418cc8841fdd.PNG)
 
+##LIST OF MAIN FUNCTION
+
+
