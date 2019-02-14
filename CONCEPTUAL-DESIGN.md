@@ -18,7 +18,8 @@ Build a seed sowing bot. The bot should be easy to use i.e. the bot can be opera
 
 ## USER INTERACTION SYSTEM BEHAVIOR TABLE
 
-![user](https://user-images.githubusercontent.com/46991241/52736166-3f778f00-2fef-11e9-89b8-f2263ba1f2e9.PNG)
+![user in](https://user-images.githubusercontent.com/46991241/52771006-b7c76a00-305a-11e9-8af9-b7a3b3c7463f.PNG)
+
 
 ## FUNCTIONAL TREE
 
