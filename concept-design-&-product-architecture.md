@@ -72,33 +72,26 @@ Comparing the score from the PUGH chart. Design 2 is the most suitable Design fo
 
 ### System Interaction details table
 ||Subsystem-1|||
-|:---|:---|:---|:---|
-||Subsystem-2|Subsystem-3|Subsystem-4|
-|Energy Interaction|No|No|No|
-|Data Interaction|Yes|Yes|No|
-|Material Interaction|Yes|No|No|
-|Spatial Interaction|No|No|NO|
+|:---|:---|:---|
+||Subsystem-2|Subsystem-3|
+|Energy Interaction|No|No|
+|Data Interaction|Yes|Yes|
+|Material Interaction|No|Yes|
+|Spatial Interaction|Yes|No|
 
 ||Subsystem-2|||
-|:---|:---|:---|:---|
-||Subsystem-1|Subsystem-3|Subsystem-4|
-|Energy Interaction|No|No|No|
-|Data Interaction|Yes|Yes|Yes|
-|Material Interaction|Yes|No|No|
-|Spatial Interaction|No|No|NO|
+|:---|:---|:---|
+||Subsystem-1|Subsystem-3|
+|Energy Interaction|No|No|
+|Data Interaction|Yes|Yes|
+|Material Interaction|Yes|No|
+|Spatial Interaction|Yes|No|
 
 ||Subsystem-3|||
-|:---|:---|:---|:---|
-||Subsystem-1|Subsystem-2|Subsystem-4|
-|Energy Interaction|No|No|No|
-|Data Interaction|Yes|Yes|Yes|
-|Material Interaction|Yes|No|No|
-|Spatial Interaction|No|No|NO|
+|:---|:---|:---|
+||Subsystem-1|Subsystem-2|
+|Energy Interaction|No|No|
+|Data Interaction|Yes|Yes|
+|Material Interaction|Yes|No|
+|Spatial Interaction|No|No|
 
-||Subsystem-4|||
-|:---|:---|:---|:---|
-||Subsystem-1|Subsystem-2|Subsystem-3|
-|Energy Interaction|No|No|No|
-|Data Interaction|Yes|Yes|Yes|
-|Material Interaction|Yes|No|No|
-|Spatial Interaction|No|No|NO|
