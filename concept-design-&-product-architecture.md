@@ -22,7 +22,7 @@ use of standard parts|7|++|+|datum|--
 Total|-|9|39|0|-4
 
 ### justification:
-design idea|ojective|score given|justification
+design idea|objective|score given|justification
 -|-|-|-
 1|Accuracy|-8|Datum is equipped with sensor to dispense seed accurately in hole 
 -|rugged|9|This design contains driller sensor and most importantly sensor below the bot which can easily be affected when working in rough surface
