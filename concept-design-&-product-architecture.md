@@ -54,7 +54,5 @@ design idea|ojective|score given|justification
 
 ## PRODUCT ARCHITECTURE
 ### STEP1: CREATION OF FUNCTIONAL SYSTEM 
-![cap2](https://user-images.githubusercontent.com/46965218/52908600-40cee300-329f-11e9-9dd7-ee2119631b96.PNG)
-
-
+![cap2](https://user-images.githubusercontent.com/46965218/52908624-97d4b800-329f-11e9-8849-59f1f0fae3a7.PNG)
 
