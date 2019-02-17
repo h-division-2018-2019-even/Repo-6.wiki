@@ -60,10 +60,11 @@ Comparing the score from the PUGH chart. Design 2 is the most suitable Design fo
 
 
 ## PRODUCT ARCHITECTURE
-### STEP1: CREATION OF FUNCTIONAL SYSTEM 
+### STEP1: Creation of functional system
 ![cap2](https://user-images.githubusercontent.com/46965218/52908624-97d4b800-329f-11e9-8849-59f1f0fae3a7.PNG)
 
-### Clustering of sub-functions 
+### STEP2: Clustering of sub-functions 
 ![cap3](https://user-images.githubusercontent.com/46965218/52908714-34e42080-32a1-11e9-828c-50b28c171fde.PNG)
 
-### comonents hierarchy
+### STEP3: Components hierarchy
+![capture](https://user-images.githubusercontent.com/46991241/52917431-6f85a180-3311-11e9-9a44-c3a11aec80f8.PNG)
