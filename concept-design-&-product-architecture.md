@@ -53,7 +53,8 @@ design idea|ojective|score given|justification
 ### Best concept selected is:concept
 
 ## PRODUCT ARCHITECTURE
-### STEP1:CREATION OF FUNCTIONAL SYSTEM 
+### STEP1: CREATION OF FUNCTIONAL SYSTEM 
+![cap2](https://user-images.githubusercontent.com/46965218/52908600-40cee300-329f-11e9-9dd7-ee2119631b96.PNG)
 
 
 
