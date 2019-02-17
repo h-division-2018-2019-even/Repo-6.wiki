@@ -39,8 +39,8 @@ design idea|ojective|score given|justification
 -|use of standard parts|7|Datum contains display , driller and sensor.
 |||
 3|Accuracy|-|Datum
--|rugged|-|ADAtum
--|Capacity|-|DAtum
+-|rugged|-|Datum
+-|Capacity|-|Datum
 -|Range|-|Datum
 -|User-friendly|-|Datum
 -|use of standard parts|-|Datum
