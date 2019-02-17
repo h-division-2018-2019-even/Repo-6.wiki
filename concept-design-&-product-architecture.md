@@ -53,7 +53,9 @@ design idea|objective|score given|justification
 -|use of standard parts|-14|It contains solar plate and receiver antena
 
 
-### Best concept selected is:concept
+### Best concept selected is:concept 2
+Comparing the score from the PUGH chart. Design 4 is the most suitable Design for seed sowing.
+
 
 ## PRODUCT ARCHITECTURE
 ### STEP1: CREATION OF FUNCTIONAL SYSTEM 
