@@ -11,15 +11,15 @@ use of standard parts|7
 ### PUGH CHART 
 Objectives|weightage|concept 1|concept 2|concept 3|concept 4
 -|-|-|-|-|-
-Accuracy|-|-|-|-|-
-rugged|-|-|-|-|-
-Capacity|-|-|-|-|-
-Range|-|-|-|-|-
-User-friendly|-|-|-|-|-
-use of standard parts|-|-|-|-|-
-+Score|-|-|-|-|-
--Score|-|-|-|-|-
-Total|-|-|-|-|-
+Accuracy|8|-|-|datum|+
+rugged|9|+|++|datum|-
+Capacity|4|0|0|datum|0
+Range|5|--|0|datum|0
+User-friendly|6|+|++|datum|-
+use of standard parts|7|++|+|datum|--
++Score||29|37|0|8
+-Score||-18|-8|0|-29
+Total|-|11|29|0|-21
 
 ### justification:
 design idea|ojective|score given|justification
