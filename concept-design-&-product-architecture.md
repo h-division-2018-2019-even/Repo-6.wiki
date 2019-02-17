@@ -24,30 +24,30 @@ Total|-|11|29|0|-21
 ### justification:
 design idea|ojective|score given|justification
 -|-|-|-
-1|Accuracy|-8|-
--|rugged|9|-
--|Capacity|0|-
--|Range|-10|-
--|User-friendly|6|-
--|use of standard parts|14|-
-2|Accuracy|-8|-
--|rugged|18|-
--|Capacity|0|-
--|Range|0|-
--|User-friendly|12|-
--|use of standard parts|7|-
+1|Accuracy|-8|Datum is equipped with sensor to dispense seed accurately in hole 
+-|rugged|9|This design contains driller sensor and most importantly sensor below the bot which can easily be affected when working in rough surface
+-|Capacity|0|Same capacity as datum
+-|Range|-10|It is controlled by wire instead of datum which controlled tactile
+-|User-friendly|6|It is user for farmer to get indication from led that read in display
+-|use of standard parts|14|As this design does not contains sensor, driller and seed covering plate
+2|Accuracy|-8|Disk seed selector is less accurate than bucket belt selector
+-|rugged|18|Caterpillar tracks give more movement than gripped wheels
+-|Capacity|0|Same as datum
+-|Range|10|This design is equipped with wifi and bluetooth module so this bot can be controlled by android rather than tactile as datum
+-|User-friendly|12|Buzzer is more easy to indicate rather than to read in display
+-|use of standard parts|7|Datum contains display , driller and sensor.
 3|Accuracy|-|-
 -|rugged|-|-
 -|Capacity|-|-
 -|Range|-|-
 -|User-friendly|-|-
 -|use of standard parts|-|-
-4|Accuracy|8|-
--|rugged|-9|-
--|Capacity|0|-
--|Range|0|-
--|User-friendly|-6|-
--|use of standard parts|-14|-
+4|Accuracy|8|This design contains selector belt which is more accurate than datum
+-|rugged|-9|For movement wheels used in this bot is plane rather than datum which contains gripped wheels
+-|Capacity|0|Same as datum
+-|Range|5|This bot is controlled wirelessly rather than datum which is controlled tactile
+-|User-friendly|6|It contains LED which is more user friendly for farmer to get indicated rather than read in diaplay
+-|use of standard parts|-14|It contains solar plate and receiver antena
 
 
 ### Best concept selected is:concept
