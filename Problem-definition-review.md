@@ -48,7 +48,7 @@ S.NO|OBJECTIVES
 **pair-wise camparison  chart PCC**
 
 
-Objectives| User-friendly | Range | Capacity | accuracy | Cost efficient | Total
+Objectives| User-friendly | Range | Capacity | accuracy |rugged| Total
 -|-|-|-|-|-|-
 Userfriendly | xxxx | 0 | 0 | 0 | 0 | 0
 range| 1 | xxxx | 0 | 0 | 0 | 1
@@ -109,7 +109,7 @@ The capacity of the seed container should be 100 grams. Type of crop grown is gr
 
  ### Problem definition version 1.3 
 
-the bot should be capable of sowing the seed The data input is provided to the microcontroller, which is mounted in the machine to processes the input data. Depending on the pitch, the machine then moves through the distance specified in the pitch. The distance can be calculated using rotary encoders.It should be able to move on any path.It will indicate when the seed container is empty.This bot can be added with other sensors such as soil pH sensors and temperature and humidity sensors which are other factors in farming. 
+the bot should be capable of sowing the seed The data input is provided to the microcontroller, which is mounted in the machine to processes the input data. Depending on the pitch, the machine then moves through the distance specified in the pitch. The distance can be calculated using rotary encoders.It should be able to move on any path. It will indicate when the seed container is empty.This bot can be added with other sensors such as soil pH sensors and temperature and humidity sensors which are other factors in farming. 
 
 
 
