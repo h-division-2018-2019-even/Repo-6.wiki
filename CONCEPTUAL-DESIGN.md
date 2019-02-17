@@ -51,7 +51,9 @@ Build a seed sowing bot. The bot should be easy to use i.e. the bot can be opera
 
 ### Concept Design 4
 
-![c4](https://user-images.githubusercontent.com/46991241/52741957-a6e80b80-2ffc-11e9-97e4-0c1eec6f5a44.jpeg)
+
+![whatsapp image 2019-02-17 at 22 18 33 2](https://user-images.githubusercontent.com/46991241/52916250-ff701f00-3302-11e9-843c-959f040382da.jpeg)
+
 
 
 
