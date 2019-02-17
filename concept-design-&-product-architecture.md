@@ -75,7 +75,7 @@ Comparing the score from the PUGH chart. Design 2 is the most suitable Design fo
 |:---|:---|:---|:---|
 ||Subsystem-2|Subsystem-3|Subsystem-4|
 |Energy Interaction|No|No|No|
-|Data Interaction|Yes|Yes|Yes|
+|Data Interaction|Yes|Yes|No|
 |Material Interaction|Yes|No|No|
 |Spatial Interaction|No|No|NO|
 
