@@ -24,30 +24,30 @@ Total|-|11|29|0|-21
 ### justification:
 design idea|ojective|score given|justification
 -|-|-|-
-1|Accuracy|-|-
--|rugged|-|-
--|Capacity|-|-
--|Range|-|-
--|User-friendly|-|-
--|use of standard parts|-|-
-2|Accuracy|-|-
--|rugged|-|-
--|Capacity|-|-
--|Range|-|-
--|User-friendly|-|-
--|use of standard parts|-|-
+1|Accuracy|-8|-
+-|rugged|9|-
+-|Capacity|0|-
+-|Range|-10|-
+-|User-friendly|6|-
+-|use of standard parts|14|-
+2|Accuracy|-8|-
+-|rugged|18|-
+-|Capacity|0|-
+-|Range|0|-
+-|User-friendly|12|-
+-|use of standard parts|7|-
 3|Accuracy|-|-
 -|rugged|-|-
 -|Capacity|-|-
 -|Range|-|-
 -|User-friendly|-|-
 -|use of standard parts|-|-
-4|Accuracy|-|-
--|rugged|-|-
--|Capacity|-|-
--|Range|-|-
--|User-friendly|-|-
--|use of standard parts|-|-
+4|Accuracy|8|-
+-|rugged|-9|-
+-|Capacity|0|-
+-|Range|0|-
+-|User-friendly|-6|-
+-|use of standard parts|-14|-
 
 
 ### Best concept selected is:concept
