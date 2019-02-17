@@ -1,12 +1,12 @@
 ### weights assigned to prioritized objectives 
 OJECTIVES| WEIGHTAGE 
 -|-
-Accuracy|-
-rugged|-
-Capacity|-
-Range|-
-User-friendly|-
-use of standard parts|-
+Accuracy|8
+rugged|9
+Capacity|4
+Range|5
+User-friendly|6
+use of standard parts|7
 
 ### PUGH CHART 
 Objectives|weightage|concept 1|concept 2|concept 3|concept 4
