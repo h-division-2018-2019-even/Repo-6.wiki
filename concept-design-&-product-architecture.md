@@ -81,7 +81,7 @@ Comparing the score from the PUGH chart. Design 2 is the most suitable Design fo
 |Material Interaction|No|Yes|
 |Spatial Interaction|Yes|No|
 
-Explanation:there is no energy interaction of system 1 with 2 & 3.data interaction of 1 with 2 is control of moment.data interaction of 1 with 3 is speed of motor of speed selector.spatial interaction between 1 & 2 is distance between each seed.material interaction between 1& 3 is seeds .
+Explanation:there is no energy interaction of system 1 with 2 & 3.data interaction of 1 with 2 is control of moment.data interaction of 1 with 3 is speed of motor of speed selector.spatial interaction between 1 & 2 is Rotation of wheels with 1 dof .material interaction between 1& 3 is seeds .
 
 ||Subsystem-2||
 |:---|:---|:---|
@@ -90,7 +90,8 @@ Explanation:there is no energy interaction of system 1 with 2 & 3.data interacti
 |Data Interaction|Yes|Yes|
 |Material Interaction|Yes|No|
 |Spatial Interaction|Yes|No|
-Explanation:there is no energy interaction between 2 with 1& 3.data interaction between 2 with 3& 1 is speed of bot,indication respectively.material interaction is seed.spatial interaction between 2 & 1 is distance between each seed .
+
+Explanation:there is no energy interaction between 2 with 1& 3.data interaction between 2 with 3& 1 is speed of bot,indication respectively.material interaction is seed.spatial interaction between 2 & 1 is the rotation of wheels with 1 dof.
 
 ||Subsystem-3||
 |:---|:---|:---|
@@ -99,5 +100,7 @@ Explanation:there is no energy interaction between 2 with 1& 3.data interaction 
 |Data Interaction|Yes|Yes|
 |Material Interaction|Yes|No|
 |Spatial Interaction|No|No|
-Explanation: there is no energy interaction of 3 with 1 & 2,data interaction between 3 & 1 is indication of seed.data interaction between 3& 2 is speed of bot,material interaction between 3 &1 is seeds.
+
+Explanation: there is no energy interaction of 3 with 1 & 2,data interaction between 3 & 1 is indication of seed.data 
+             interaction between 3& 2 is speed of bot,material interaction between 3 &1 is seeds.
 
