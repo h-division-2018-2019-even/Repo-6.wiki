@@ -68,7 +68,9 @@ Comparing the score from the PUGH chart. Design 2 is the most suitable Design fo
 
 ### STEP3: Components hierarchy
 
-![capture](https://user-images.githubusercontent.com/46991241/52917572-19b1f900-3313-11e9-92e4-f51adaecb791.PNG)
+
+![new](https://user-images.githubusercontent.com/46991241/52929410-552be200-336a-11e9-9ef6-0235bed97769.PNG)
+
 
 ### System Interaction details table
 ||Subsystem-1||
