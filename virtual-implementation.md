@@ -4,3 +4,7 @@
 ![control](https://user-images.githubusercontent.com/46965218/54340036-7e374e00-465c-11e9-9396-5c76e9aa1270.PNG)
 ### 2.SPRINKLER UNIT 
 
+![sp](https://user-images.githubusercontent.com/46965218/54340178-d53d2300-465c-11e9-9d0f-bbd669d4a6d9.PNG)
+### 3.MOVEMENT UNIT 
+
+
