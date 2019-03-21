@@ -10,7 +10,6 @@
 ![mo](https://user-images.githubusercontent.com/46965218/54340374-3a911400-465d-11e9-8a04-7a1acc3e5647.PNG)
 ### 4. SEED DISPENSING UNIT
 
-![se](https://user-images.githubusercontent.com/46965218/54340497-8217a000-465d-11e9-86a2-646c2e7cad1f.PNG)
 
 
 
