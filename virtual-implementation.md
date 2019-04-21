@@ -33,9 +33,12 @@ for the movement
 ### circuit diagram 
 ![image](https://user-images.githubusercontent.com/46965218/56472078-c9bcf300-6477-11e9-800a-3bb45ad318b9.png)
 ### BOM
-![dispic](https://user-images.githubusercontent.com/46965218/56472131-57004780-6478-11e9-9f80-4ca1abf714cb.PNG)
-### billing of material
-![Capture3](https://user-images.githubusercontent.com/46965218/54741560-e057fc00-4be4-11e9-97c9-d5824909cca0.PNG)
+![disbom](https://user-images.githubusercontent.com/46965218/56472161-c2e2b000-6478-11e9-9d69-1b9a6ad2db61.PNG)
 
+## entire system 
+### flow chart of the entire system 
+
+
+### circuit diagram 
 
 
