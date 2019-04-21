@@ -19,8 +19,14 @@ to sprinkle water
 
 
 ### 3.MOVEMENT UNIT
+for the movement 
+![mov](https://user-images.githubusercontent.com/46965218/56471789-2a4a3100-6474-11e9-80d8-807522deaa39.PNG)
+### circuit diagram
 
-![mo](https://user-images.githubusercontent.com/46965218/54340374-3a911400-465d-11e9-8a04-7a1acc3e5647.PNG)
+![movpic](https://user-images.githubusercontent.com/46965218/56471808-8ca33180-6474-11e9-9aa6-7d193b42fa08.PNG)
+### BOM
+![movbom](https://user-images.githubusercontent.com/46965218/56471895-6336d580-6475-11e9-9bb5-398b8f889b5e.PNG)
+
 ### 4. SEED DISPENSING UNIT
 
 ![Capture](https://user-images.githubusercontent.com/46965218/54741350-337d7f00-4be4-11e9-94de-a76f6c9c7e57.PNG)
