@@ -27,7 +27,7 @@ for the movement
 ### BOM
 ![movbom](https://user-images.githubusercontent.com/46965218/56471895-6336d580-6475-11e9-9bb5-398b8f889b5e.PNG)
 
-### 4. SEED DISPENSING UNIT
+### 4.
 
 ![Capture](https://user-images.githubusercontent.com/46965218/54741350-337d7f00-4be4-11e9-94de-a76f6c9c7e57.PNG)
 ### circuit diagram 
