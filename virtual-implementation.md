@@ -8,8 +8,11 @@ for the obstacle detection & control of the movement
 ### BOM
 ![conbom](https://user-images.githubusercontent.com/46965218/56471658-8e6bf580-6472-11e9-8730-c7f702d28cc5.PNG)
 
-### 2.SPRINKLER UNIT 
+### 2.SPRINKLER UNIT  
+to sprinkle water 
+![sprik](https://user-images.githubusercontent.com/46965218/56471689-db4fcc00-6472-11e9-9d12-eaec4b081528.PNG)
 
+### circuit diagram 
 
 
 ### 3.MOVEMENT UNIT
