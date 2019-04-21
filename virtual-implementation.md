@@ -30,7 +30,10 @@ for the movement
 ### 4. SEED DISPENSING UNIT
 
 ![Capture](https://user-images.githubusercontent.com/46965218/54741350-337d7f00-4be4-11e9-94de-a76f6c9c7e57.PNG)
-
+### circuit diagram 
+![image](https://user-images.githubusercontent.com/46965218/56472078-c9bcf300-6477-11e9-800a-3bb45ad318b9.png)
+### BOM
+![dispic](https://user-images.githubusercontent.com/46965218/56472131-57004780-6478-11e9-9f80-4ca1abf714cb.PNG)
 ### billing of material
 ![Capture3](https://user-images.githubusercontent.com/46965218/54741560-e057fc00-4be4-11e9-97c9-d5824909cca0.PNG)
 
