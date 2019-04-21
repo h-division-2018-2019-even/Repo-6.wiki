@@ -5,10 +5,11 @@ for the obstacle detection & control of the movement
 ![cont](https://user-images.githubusercontent.com/46965218/56471444-3207d680-6470-11e9-8166-3e9df2103cde.PNG)
 ### circuit diagram
 ![contpic](https://user-images.githubusercontent.com/46965218/56471529-49938f00-6471-11e9-8bac-e9418252f17d.PNG)
+### BOM
+![conbom](https://user-images.githubusercontent.com/46965218/56471658-8e6bf580-6472-11e9-8730-c7f702d28cc5.PNG)
 
 ### 2.SPRINKLER UNIT 
 
-![Capture1](https://user-images.githubusercontent.com/46965218/54741413-6889d180-4be4-11e9-9d22-a7c7e1a7e262.PNG)
 
 
 ### 3.MOVEMENT UNIT
