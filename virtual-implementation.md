@@ -13,7 +13,8 @@ to sprinkle water
 ![sprik](https://user-images.githubusercontent.com/46965218/56471689-db4fcc00-6472-11e9-9d12-eaec4b081528.PNG)
 
 ### circuit diagram 
-
+![sprinl ic](https://user-images.githubusercontent.com/46965218/56471730-3da8cc80-6473-11e9-91c9-595713260cfe.PNG)
+### BOM 
 
 ### 3.MOVEMENT UNIT
 
