@@ -40,5 +40,8 @@ for the movement
 
 
 ### circuit diagram 
+![allpic](https://user-images.githubusercontent.com/46965218/56472310-71d3bb80-647a-11e9-9cd5-1bc3265555c3.PNG)
 
+### BOM
+![allbom](https://user-images.githubusercontent.com/46965218/56472314-7f894100-647a-11e9-8583-0b07334a4301.PNG)
 
