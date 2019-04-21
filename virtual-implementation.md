@@ -37,6 +37,7 @@ for the movement
 
 ## entire system 
 ### flow chart of the entire system 
+![all](https://user-images.githubusercontent.com/46965218/56472623-4783fd00-647e-11e9-917d-73caf99fea19.PNG)
 
 
 ### circuit diagram 
