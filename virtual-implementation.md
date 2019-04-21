@@ -15,6 +15,8 @@ to sprinkle water
 ### circuit diagram 
 ![sprinl ic](https://user-images.githubusercontent.com/46965218/56471730-3da8cc80-6473-11e9-91c9-595713260cfe.PNG)
 ### BOM 
+![sprokbom](https://user-images.githubusercontent.com/46965218/56471772-d17a9880-6473-11e9-96e2-3eedb152ff6f.PNG)
+
 
 ### 3.MOVEMENT UNIT
 
