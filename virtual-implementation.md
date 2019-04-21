@@ -3,6 +3,8 @@
 for the obstacle detection & control of the movement
 
 ![cont](https://user-images.githubusercontent.com/46965218/56471444-3207d680-6470-11e9-8166-3e9df2103cde.PNG)
+### circuit diagram
+![contpic](https://user-images.githubusercontent.com/46965218/56471529-49938f00-6471-11e9-8bac-e9418252f17d.PNG)
 
 ### 2.SPRINKLER UNIT 
 
