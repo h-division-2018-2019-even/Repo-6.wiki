@@ -29,6 +29,7 @@ for the movement
 ![movpic](https://user-images.githubusercontent.com/46965218/56471808-8ca33180-6474-11e9-9aa6-7d193b42fa08.PNG)
 ### BOM
 ![movbom](https://user-images.githubusercontent.com/46965218/56471895-6336d580-6475-11e9-9bb5-398b8f889b5e.PNG)
+![bel](https://user-images.githubusercontent.com/46991241/56718812-1dbc2600-675d-11e9-981d-055cba9ad63f.PNG)
 
 ### 4.
 
@@ -38,6 +39,7 @@ for the movement
 ### BOM
 ![disbom](https://user-images.githubusercontent.com/46965218/56472161-c2e2b000-6478-11e9-9d69-1b9a6ad2db61.PNG)
 
+![disp](https://user-images.githubusercontent.com/46991241/56718820-214fad00-675d-11e9-93a2-be5ccd2b1b35.PNG)
 ## entire system 
 ### flow chart of the entire system 
 ![all](https://user-images.githubusercontent.com/46965218/56472623-4783fd00-647e-11e9-917d-73caf99fea19.PNG)
