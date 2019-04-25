@@ -18,7 +18,119 @@ An ultrasonic sensor is used for the obstacle detection .it is placed in the fro
 
 
 ### program for the movement & ultrasonic sensor
+#define echopin 42
+#define trigpin 44
+int seed1=22;
+int seed2=24;
+long duration;
+int distance;
+void setup() {
+  pinMode(echopin,INPUT);
+  pinMode(trigpin,OUTPUT);
+  pinMode(seed1, OUTPUT);   //Set CW as an output//
+  pinMode(seed2, OUTPUT);
+    Serial.begin(9600);
 
+}
+int en1=2;
+int in1=3;
+int in2=4;
+int in3=5;
+int in4=6;
+int en2=7;
+
+void forward()
+{
+  digitalWrite(en1,HIGH);
+  digitalWrite(en2,HIGH); 
+  digitalWrite(in1,HIGH); 
+  digitalWrite(in2,LOW);
+  digitalWrite(in3,HIGH); 
+  digitalWrite(in4,LOW);  
+ 
+}
+
+void backward()
+{
+  digitalWrite(en1,HIGH);
+  digitalWrite(en2,HIGH); 
+  digitalWrite(in1,LOW); 
+  digitalWrite(in2,HIGH);
+  digitalWrite(in3,LOW); 
+  digitalWrite(in4,HIGH);  
+    
+
+}
+void left()
+{
+  digitalWrite(en1,HIGH);
+  digitalWrite(en2,HIGH); 
+  digitalWrite(in1,LOW); 
+  digitalWrite(in2,HIGH);
+  digitalWrite(in3,HIGH); 
+  digitalWrite(in4,LOW);  
+
+ 
+}
+void right()
+{
+  digitalWrite(en1,HIGH);
+  digitalWrite(en2,HIGH); 
+  digitalWrite(in1,HIGH); 
+  digitalWrite(in2,LOW);
+  digitalWrite(in3,LOW); 
+  digitalWrite(in4,HIGH);  
+
+}
+void stop()
+{
+  digitalWrite(en1,LOW);
+  digitalWrite(en2,LOW); 
+  digitalWrite(in1,LOW); 
+  digitalWrite(in2,LOW);
+  digitalWrite(in3,LOW); 
+  digitalWrite(in4,LOW); 
+     
+}
+
+void loop()
+{    
+    digitalWrite(seed1,LOW);
+    digitalWrite(seed2,LOW);
+  while(Serial.available())
+  {
+  char data=Serial.read();
+    if(data=='F')
+    {    digitalWrite(seed1,LOW);
+        digitalWrite(seed2,LOW);
+      forward();
+    }
+        else if(data=='B')
+    {
+      backward();
+         digitalWrite(seed1,LOW);
+         digitalWrite(seed2,LOW);
+    }
+        else if(data=='L')
+    {  
+      left();
+       digitalWrite(seed1,HIGH);
+       digitalWrite(seed2,HIGH);
+    }
+        else if(data=='R')
+    {   digitalWrite(seed1,LOW);
+        digitalWrite(seed2,LOW);      
+      right();
+    }
+     else if(data=='S')
+    {   digitalWrite(seed1,LOW);
+        digitalWrite(seed2,LOW);
+      stop();
+    }
+       
+  }
+
+}
 
 ### built subsystem photo:
  
