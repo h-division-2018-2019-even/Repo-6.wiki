@@ -18,6 +18,8 @@ to sprinkle water
 ### BOM 
 ![sprokbom](https://user-images.githubusercontent.com/46965218/56471772-d17a9880-6473-11e9-96e2-3eedb152ff6f.PNG)
 
+![sprink](https://user-images.githubusercontent.com/46991241/56718579-a8e8ec00-675c-11e9-8295-ad46041a9c0e.PNG)
+
 
 ### 3.MOVEMENT UNIT
 for the movement 
