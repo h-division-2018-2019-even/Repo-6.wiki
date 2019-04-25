@@ -7,6 +7,7 @@ for the obstacle detection & control of the movement
 ![contpic](https://user-images.githubusercontent.com/46965218/56471529-49938f00-6471-11e9-8bac-e9418252f17d.PNG)
 ### BOM
 ![conbom](https://user-images.githubusercontent.com/46965218/56471658-8e6bf580-6472-11e9-8730-c7f702d28cc5.PNG)
+![sonar](https://user-images.githubusercontent.com/46991241/56718401-4bed3600-675c-11e9-925f-ba60261cafa6.PNG)
 
 ### 2.SPRINKLER UNIT  
 to sprinkle water 
