@@ -5,5 +5,5 @@ Agriculture is the backbone of Indian economy. Planting is the most important pr
 As we are interested in Embedded Electronics & automated based projects and there are many advantages of the embedded a system We can control the speed of the DC motor which is an electrical component & uses the source coding. We are motivated for doing this project because it is automated, which involves all the streams of engineering like software,electronics,mechanical, robotics and here we get to deal with the controller, it's interfacing with the dc motors, interfacing with the ultrasonic sensor, a linear actuator which is used for opening and closing of the valve required for the dispensing of seeds and so on.
 
 The need statement is seed sowing bot.the problem identified is that bot should dig the soil, sow the seed, cover the dug soil, water the soil.this can be solved by various ideas which are attached in the conceptual design page.
- the **HELFRUS** (high efficient labour friendly robotic unibody source ) has the ability to reach all the expectation of the need statement.
+ the **HELFRUS** (high efficient labour friendly robotic unibody sower ) has the ability to reach all the expectation of the need statement.
 
